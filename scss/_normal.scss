@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+}
+
+body,
+html {
+    height: 100%;
+}
+
+body a {
+    transition: 0.5s all;
+    -webkit-transition: 0.5s all;
+    -moz-transition: 0.5s all;
+    -o-transition: 0.5s all;
+    -ms-transition: 0.5s all;
+    text-decoration: none;
+    outline: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    margin: 0;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+
+a:hover {
+    text-decoration: none;
+}
+
+:hover {
+    text-decoration: none;
+    -webkit-transition: all 200ms linear;
+    transition: all 200ms linear;
+}
+
+:focus {
+    outline: none;
+    text-decoration: none;
+}
+
+.container-fluid {
+    width: 100%;
+    padding-right: var(--bs-gutter-x, 6rem);
+    padding-left: var(--bs-gutter-x, 6rem);
+    margin-right: auto;
+    margin-left: auto;
+
+    @media (max-width: 991.98px) {  padding-right: var(--bs-gutter-x, 2rem);
+        padding-left: var(--bs-gutter-x, 2rem); }
+
+    @media (max-width: 767.98px) { 
+        padding-right: var(--bs-gutter-x, 1rem);
+        padding-left: var(--bs-gutter-x, 1rem);
+
+     }
+}
+
+.btn {
+    &.btn-primary{
+        background-color:$color_primary;
+        border: 0;
+        border-radius: 0;
+        padding: 13px 30px;
+        font-size: 16px;
+
+        &:hover{
+            background-color:$color_secondary;
+        }
+    }
+}
+
+
+.btn {
+    &.btn-secondary{
+        background-color:$color_white;
+        color: $color_black;
+        border: 0;
+        border-radius: 0;
+        padding: 13px 30px;
+        font-size: 16px;
+
+        @media (max-width: 991.98px) { 
+           
+                background-color: #ffffff;
+                color: #000000;
+                border: 0;
+                border-radius: 0;
+                padding: 6px 10px;
+                font-size: 12px;
+                position: absolute;
+                top: 7px;
+                right: 50px;
+           
+         }
+
+        &:hover{
+            background-color:$color_secondary;
+            color: $color_white;
+        }
+    }
+}
+
+
+
+
+
+
+

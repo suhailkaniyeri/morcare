@@ -1,0 +1,679 @@
+.banner_section{
+    background-image:url(../images/banner_bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+
+    .banner_inner{
+        .banner_caption{
+            font-family: 'Poppins', sans-serif;
+            @media (max-width: 991.98px) { padding-top: 80px; text-align: center; }
+            h1{
+               font-size: 80px;
+               color: $color_black;
+               font-weight: 600;
+               text-shadow: 0px 3px 6px #00000029;
+
+               @media (min-width: 991px) and (max-width: 1400px) { font-size: 48px; }
+
+               @media (max-width: 991.98px) { 
+                font-size: 38px;
+                text-align: center; }
+            }
+
+            h5{
+                font-size: 16px;
+                color: $color_black;
+                font-weight: 500;
+                text-shadow: 0px 3px 6px #00000029;
+                text-decoration: underline;
+                @media (max-width: 991.98px) { 
+                 
+                    text-align: center; }
+             }
+
+             .btn{
+margin-top: 30px;
+                 &.btn_primary{
+                     font-family:"Futura Bk BT";
+                     background-color: $color_black;
+                     color: $color_white;
+                     font-size: 15px;
+                     border-radius: 0;
+                     padding: 12px 30px;
+                    
+                     &:hover{
+                         background-color: $color_white;
+                         color: $color_black;
+                     }
+                 }
+             }
+        }
+    }
+}
+
+.clothe_section{
+    padding: 100px 0;
+    @media (max-width: 991.98px) {   padding: 50px 0; }
+
+    .clothe_inner{
+        display: grid;
+        gap: 20px;
+
+        img{
+            width: 100%;
+        }
+
+   
+
+        .clothe_rectangle{
+
+            &:hover{
+
+                .clothe_info {
+                    background-color: $color_black;
+                    transition: 0.5s all;
+                    -webkit-transition: 0.5s all;
+                    -moz-transition: 0.5s all;
+                    -o-transition: 0.5s all;
+                    -ms-transition: 0.5s all;
+                    text-decoration: none;
+                    outline: none;
+                   
+                    h5{
+         
+                        color: $color_white;
+        
+                    }
+                
+                    h3{
+                
+                        color: $color_white;
+          
+                    }
+                
+                    a{
+            
+                        color: $color_white;
+              
+                    }
+                }
+            }
+           
+            @media (max-width: 992px) {  margin-bottom: 20px; }
+
+            img{
+                @media (max-width: 992px) {  width: 100%; } 
+            }
+        }
+
+        @media (max-width: 992px) { display: block; }
+
+  .rectangle_1 {
+      position: relative;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 1;
+    grid-row-end: 2;
+
+
+}
+
+.rectangle_2 {
+    position: relative;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    height: max-content;
+
+
+    
+   
+}
+
+ .rectangle_3 {
+    position: relative;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 2;
+    grid-row-end: 3;
+
+
+
+    
+}
+
+.rectangle_4 {
+    position: relative;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 2;
+    grid-row-end: 3;
+    align-self: self-end;
+
+
+}
+
+.clothe_info{
+
+   
+   
+
+    &.dyeing_clothe{
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        background-color: $color_white;
+        color: $color_black;
+        padding: 20px;
+        z-index: 999;
+    }
+
+    &.manufacturing_clothe{
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        background-color: $color_white;
+        color: $color_black;
+        padding: 20px;
+        z-index: 999;
+
+        @media (max-width: 991.98px) { left: 0; right: unset; }
+    }
+    
+
+    h5{
+        font-family: 'Poppins', sans-serif;
+        font-size: 12px;
+        color: $color_black;
+        font-weight: 300;
+        margin-bottom: 6px;
+    }
+
+    h3{
+        font-family: 'Poppins', sans-serif;
+        font-size: 24px;
+        color: $color_black;
+        font-weight: 600;
+        margin-bottom: 20px;
+    }
+
+    a{
+        font-family: 'Poppins', sans-serif;
+        font-size: 14px;
+        color: $color_black;
+        font-weight: 400;
+    }
+
+
+}
+    }
+
+
+      
+}
+
+.collections_section{
+    background-image: url(../images/collection_bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 603px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @media (max-width: 991.98px) { height: 430px; }
+
+    .collection_inner{
+        font-family: 'Poppins', sans-serif;
+      text-align: center;
+
+  
+      
+
+      h1{
+        font-size: 65px;
+        color: $color_white;
+        font-weight: 600;
+        text-transform: uppercase;
+
+        @media (max-width: 991.98px) { font-size: 36px; }
+
+     }
+
+     p{
+         font-size: 18px;
+         color: $color_white;
+         font-weight: 300;
+      }
+
+      .btn{
+        margin-top: 30px;
+                         &.btn_primary{
+                             font-family:"Futura Bk BT";
+                             background-color: transparent;
+                             border: 1px solid $color_white;
+                             color: $color_white;
+                             font-size: 15px;
+                             border-radius: 0;
+                             padding: 12px 30px;
+
+                             &:hover{
+                                background-color: $color_white;
+                                color: $color_black;
+                            }
+                            
+                             .fas{
+                                 font-size: 12px;
+                             }
+                         }
+                     }
+
+                    
+
+
+    }
+}
+
+
+.apparel_section{
+
+    .apparel_title{
+        padding: 30px 0;
+        @media (max-width: 991.98px) { text-align: center; }
+        h2{
+            font-family: 'Poppins', sans-serif;
+            font-size: 32px;
+            color: $color_black;
+            font-weight: 300;
+    
+            span{
+    font-weight: 600;
+            }
+        }
+    }
+
+    .apparel_inner{
+
+        .apparel_list{
+          display: flex;
+          align-items: center;
+          @media (max-width: 991.98px) { display: block; }
+
+          .apparel_item{
+              position: relative;
+              img{
+                @media (max-width: 991.98px) { width: 100%; }
+              }
+          }
+
+        }
+     
+        .bg_over{
+            background: transparent linear-gradient(
+180deg
+, #00000000 0%, #000000 100%) 0% 0%;
+    height: 100%;
+    width: 100%;
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+         }
+
+         .apparel_info{
+             position: absolute;
+             left: 20px;
+             bottom: 20px;
+             z-index: 999;
+
+             p{
+                font-family:"Futura Bk BT";
+                font-size: 17px;
+                color: $color_white;
+                font-weight: 300;
+                line-height: 26px;
+                margin-bottom: 20px;
+                padding-right: 15px;
+            }
+        
+            h2{
+                font-family: 'Poppins', sans-serif;
+                font-size: 21px;
+                color: $color_white;
+                font-weight: 600;
+                margin-bottom: 10px;
+            }
+        
+            a{
+                font-family:"Futura Bk BT";
+                font-size: 14px;
+                color: $color_white;
+                font-weight: 400;
+
+                .fas{
+                    font-size: 12px;
+                }
+            }
+         }
+    }
+}
+
+
+
+.customer_section{
+padding: 50px 0;
+border-bottom: 1px solid #EAE9E5;
+
+.customer_head{
+
+    h2{
+        font-family: 'Poppins', sans-serif;
+        font-size: 32px;
+        color: $color_black;
+        font-weight: 300;
+
+        span{
+font-weight: 600;
+        }
+    }
+}
+
+    .customer_inner{
+        margin-top: 50px;
+
+        .slick-arrow{
+            display: none!important;
+        }
+
+        .slick-dots {
+     padding-top: 20px;
+            li{
+                width: 12px;
+                height: 12px;
+                margin: 0 3px;
+
+                &.slick-active {
+                 button{
+                    background: #000000;
+                    opacity: 1;
+                 }
+                }
+                button{
+                    width: 12px;
+                    height: 12px;
+                    background: #E5E4E4;
+                    border-radius: 50%;
+                }
+            }
+        }
+
+        .slider {
+            width: 100%;
+            margin: auto;
+            text-align: center;
+     
+        }
+    
+        .slick-slide {
+          margin: 0px 20px;
+        }
+    
+        .slick-slide img {
+          width: 100%;
+        }
+    
+        .slick-prev:before,
+        .slick-next:before {
+          color: black;
+        }
+    
+    
+        .slick-slide {
+          transition: all ease-in-out .3s;
+          opacity: .2;
+        }
+        
+        .slick-active {
+          opacity: .5;
+        }
+    
+        .slick-current {
+          opacity: 1;
+        }
+
+        .customer_item{
+            h3{
+                font-family: 'Poppins', sans-serif;
+                font-size: 18px;
+                font-weight: 500;
+                color: $color_black;
+                
+            }
+
+            p{
+                font-family: "Futura Bk BT";
+                font-size: 19px;
+                font-weight: 300;
+                color: #000000;
+                line-height: 30px;
+                margin: 12px 0;
+               
+            }
+
+            h5{
+                font-family: 'Poppins', sans-serif;
+                font-size: 14px;
+                font-weight: 300;
+                color: #000000;
+                margin-bottom: 15px;
+
+                span{
+                    font-weight: 600;
+                }
+
+               
+            }
+            .user_img{
+                img{
+                    width: auto;
+                }
+            }
+        }
+    }
+}
+
+
+
+.certifications_section{
+    padding: 60px 0;
+
+    .certifications_inner{
+
+        
+
+        .certifications_br{
+            width: 1px;
+            height: 100%;
+            background-color: #9c9c9c;
+            border: 0;
+            margin: 0 100px;
+        }
+
+        h4{
+            font-family: 'Poppins', sans-serif;
+            font-size: 25px;
+            font-weight: 400;
+            color: #000000;
+            margin-bottom: 10px;
+
+        }
+
+        ul{
+            list-style: none;
+            li{
+                display: inline-block;
+            }
+        }
+    }
+}
+
+
+.business_section{
+    background-image: url(../images/business_bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+    padding: 50px 0;
+
+    .business_title{
+        @media (max-width: 991.98px) { text-align: center; }
+
+        h2{
+            font-family: 'Poppins', sans-serif;
+            font-size: 32px;
+            color: $color_black;
+            font-weight: 300;
+    
+            span{
+    font-weight: 600;
+            }
+        }
+    }
+
+    .business_inner{
+        overflow: hidden;
+
+        .slick-arrow{
+            display: none!important;
+        }
+
+        .slick-dots {
+     padding-top: 20px;
+            li{
+                width: 12px;
+                height: 12px;
+                margin: 0 3px;
+
+                &.slick-active {
+                 button{
+                    background: #000000;
+                    opacity: 1;
+                 }
+                }
+                button{
+                    width: 12px;
+                    height: 12px;
+                    background: #E5E4E4;
+                    border-radius: 50%;
+                }
+            }
+        }
+margin-top: 40px;
+        .business_item{
+            padding-bottom: 25px;
+
+            .card{
+                border-radius: 0;
+                border: 0;
+                .card-top-title{
+                    font-family: 'Poppins', sans-serif;
+                    font-size: 16px;
+                    color: #FF4100;
+                    font-weight: 300;
+                }
+
+                .card-title{
+                    font-family: "Futura Bk BT";
+                    font-size: 27px;
+                    color: $color_black;
+                    font-weight: 500;
+                    margin: 5px 0;
+                }
+
+                .card-text{
+                    font-family: "Futura Bk BT";
+                    font-size: 18px;
+                    color: $color_black;
+                    font-weight: 300;
+                    line-height: 26px;
+                    margin-bottom: 15px;
+                }
+
+                .btn{
+                    margin-top: 10px;
+                                     &.btn_primary{
+                                         font-family:"Futura Bk BT";
+                                         color: $color_black;
+                                         font-size: 15px;
+                                         padding: 0;
+                                     
+                                        
+                                        .fas{
+                                            font-size: 13px;
+                                        }
+                                     }
+                                 }
+            }
+        }
+    }
+}
+
+.slick-list {
+    margin: 0 -7px !important;
+  }
+  
+  .slick-slide > div {
+    padding: 0 7px !important;
+  }
+
+  .subscribe_section{
+      padding: 60px 0;
+
+      .subscribe_inner{
+          h3{
+            font-family: 'Poppins', sans-serif;
+            font-size: 30px;
+            color: $color_black;
+            font-weight: 600;
+            @media (max-width: 991.98px) {     text-align: center;
+                margin-bottom: 20px; }
+          }
+
+          form{
+position: relative;
+            .form-control{
+                background-color: #F2F2F2;
+                color: $color_black;
+                font-size: 18px;
+                font-weight: 300;
+                border: 0;
+                border-radius: 0;
+                padding: 20px 15px;
+            }
+
+            .btn{
+                position: absolute;
+                top: 0;
+                right: 0;
+                                 &.btn_primary{
+                                     background-color: $color_black;
+                                     color: $color_white;
+                                     padding: 0;
+                                     border-radius: 0;
+                                     height: 67px;
+                                     width: 80px;
+                                 
+                                    
+                                    .fas{
+                                        font-size: 25px;
+                                    }
+                                 }
+                             }
+          }
+      }
+  }

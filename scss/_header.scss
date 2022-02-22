@@ -1,0 +1,122 @@
+
+
+.main_header{
+
+    .header_top{
+      background-color: $color_black;
+      display: inline-block;
+      padding: 13px 0;
+      width: 100%;
+
+      .customer_care{
+        @media (max-width: 991.98px) { text-align: center; margin-bottom: 10px; }
+          a{
+              color: $color_white;
+              font-size: 16px;
+              font-weight: 300;
+              font-family:"Futura Bk BT";
+          }
+      }
+
+      .my_account{
+          text-align: end;
+          @media (max-width: 991.98px) { text-align: center; }
+          ul{
+              list-style: none;
+              li{
+
+                  display: inline-block;
+                  a{
+                    color: $color_white;
+                    font-size: 16px;
+                    font-weight: 300;
+                    font-family:"Futura Bk BT";
+                    padding-right: 15px;
+                  }
+              }
+          }
+      }
+    }
+}
+
+.user_icon{
+    height: 15px;
+    width: 15px;
+}
+
+.user_account{
+    position: relative;
+    padding-left: 20px;
+    
+    &::after{
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 0;
+        height:100%;
+        width: 1px;
+        background-color: #575757;
+    }
+}
+
+.logo {
+    padding: 10px 0;
+}
+
+.navbar{
+padding: 10px 0;
+    .navbar-nav{
+
+        .nav-item{
+           
+            .nav-link{
+                color: $color_black;
+                font-size: 17px;
+                font-weight: 300;
+                font-family:"Futura Bk BT";
+                padding-right: 15px;
+
+                @media (min-width: 991px) and (max-width: 1200px) { font-size: 14px; padding-right: 5px; }
+
+                &.active{
+                    font-weight: 900;
+                }
+            }
+        }
+    }
+}
+
+.navbar-light .navbar-toggler {
+
+
+    @media (max-width: 991.98px) {    color: #000;
+        border-color: transparent;
+        opacity: 1;
+        padding-right: 0;
+    
+    }
+}
+
+.navbar {
+    @media (max-width: 991.98px) {justify-content: flex-end; }
+}
+
+.header_bottom{
+    @media (max-width: 991.98px) {    padding: 10px 0; }
+}
+
+.navbar-toggler:focus{
+    box-shadow: none;
+}
+
+.navbar-collapse {
+
+    @media (max-width: 991.98px) {     flex-basis: 100%;
+        flex-grow: 1;
+        align-items: center;
+        position: absolute;
+        top: 47px;
+        background-color: #fff;
+        width: 100%;
+        padding:0 20px; }
+}
